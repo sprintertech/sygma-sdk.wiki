@@ -4,5 +4,5 @@ Each resource may have a different fee strategy. Currently, Sygma supports two s
 
 > Basic fee strategy - The fee is a static value configured on the smart contract. For more information, please refer to the [Fees section](https://github.com/sygmaprotocol/sygma-solidity/wiki/Fees) inside the [Solidity repository](https://github.com/sygmaprotocol/sygma-solidity).
 
-> Fee Oracle strategy - The fee is determined by fetching a fee quote from Sygma's fee oracle service, which calculates the execution cost on the destination chain. For more information, please refer to the [Fees selection](https://github.com/sygmaprotocol/sygma-solidity/wiki/Fees) inside the [Solidity repository](https://github.com/sygmaprotocol/sygma-solidity), or consult the fee oracle's wiki page.
+> Fee Oracle strategy - The fee is determined by fetching a fee quote from Sygma's fee oracle service, which calculates the execution cost on the destination chain. For more information, please refer to the [Fees selection](https://github.com/sygmaprotocol/sygma-solidity/wiki/Fees) inside the [Solidity repository](https://github.com/sygmaprotocol/sygma-solidity), or consult the [fee oracle's wiki page](https://github.com/sygmaprotocol/sygma-fee-oracle/wiki).
 
