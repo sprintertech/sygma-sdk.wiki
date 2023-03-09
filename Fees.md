@@ -1,8 +1,0 @@
-Before submitting a deposit transaction, fee information must be obtained and then passed as an argument when calling the [`sygma.deposit()`](https://github.com/sygmaprotocol/sygma-sdk/blob/324d77cd9c0398e9ffddd85481675bbb3b4cdf45/packages/sdk/src/Sygma.ts#L496) function.
-
-Each resource may have a different fee strategy. Currently, [Sygma supports two fee strategies: Static and Dynamic](https://github.com/sygmaprotocol/sygma-relayer/wiki/General#fee-strategies). The SDK provides the [`fetchFeeData()`](https://github.com/sygmaprotocol/sygma-sdk/blob/324d77cd9c0398e9ffddd85481675bbb3b4cdf45/packages/sdk/src/Sygma.ts#L564) method which determines the fee strategy for a specific resource based on the configuration and fetches final fee accordingly. Additionally, it exposes methods for fetching fee information for a specific strategy: [`fetchBasicFeeData()`](https://github.com/sygmaprotocol/sygma-sdk/blob/324d77cd9c0398e9ffddd85481675bbb3b4cdf45/packages/sdk/src/Sygma.ts#L601) and [`fetchFeeOracleData()`](https://github.com/sygmaprotocol/sygma-sdk/blob/324d77cd9c0398e9ffddd85481675bbb3b4cdf45/packages/sdk/src/Sygma.ts#L640).
-
-> Static fee strategy - The fee is a static pre-configured value. For more information, please refer to the [Static fee strategy section](https://hackmd.io/MQ3chWyRSv2ek1DXPdPyZA#Static-fee-strategy).
-
-> Dynamic fee strategy - The fee is determined by fetching a fee estimate from Sygma's Fee Oracle service, which calculates the execution cost on the destination chain. For more information, please refer to the [fee oracle's wiki page](https://github.com/sygmaprotocol/sygma-fee-oracle/wiki).
-
